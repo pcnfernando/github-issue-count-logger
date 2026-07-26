@@ -1,0 +1,3 @@
+[workspace]
+title = "MCP"
+packages = ["mcp_based"]

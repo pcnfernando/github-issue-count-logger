@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wso2-integration-platform": {
+      "type": "stdio",
+      "command": "/home/chiran/Github/choreo-cli/bin/linux-amd64/wso2-integration-platform",
+      "args": [
+        "start-mcp-server"
+      ]
+    }
+  }
+}
